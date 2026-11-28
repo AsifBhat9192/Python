@@ -28,3 +28,6 @@
 
 tuple1=(1,2,3,4,5)
 tuple2=[i for i in tuple1 ]  
+
+git config --global user.email asifbhat9192@gmail.com
+  git config --global user.name AsifBhat9192
