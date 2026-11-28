@@ -1,0 +1,2 @@
+#Multiple string types
+MyDetails=""

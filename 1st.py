@@ -1,0 +1,6 @@
+print("Hello")
+print("name=Asif")
+print("clas=1st year")
+print("address=Magam")
+print("pincode=193401")
+print("my hobby is cycling")
