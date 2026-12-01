@@ -16,4 +16,3 @@ RollsRoyce_Phantom.displayinterior()
 class Samsung:
      def __init__(self,processor,ram,rom,colour,):
           self.processor=processor
-          
