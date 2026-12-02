@@ -1,5 +1,0 @@
-is_he_10th_pass=False
-is_he_12th_pass=False
-is_he_8th_pass=True
-JobQualified=is_he_10th_pass or is_he_12th_pass or is_he_8th_pass
-print(JobQualified)
