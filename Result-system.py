@@ -8,7 +8,7 @@
 # print(JK_Bose_Result.get(roll_number))
 
 #Mini Result System 
-print('<<<< Welcomr to mini result system >>>>')
+print('<<<< Welcome to mini result system >>>>')
 Results={
     1001:['Name= Asif Bhat',
           'Class= 12th',
